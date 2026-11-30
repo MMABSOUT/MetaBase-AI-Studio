@@ -1,0 +1,5 @@
+{
+  "name": "Metabase",
+  "description": "Interactive business intelligence and analytics workspace for exploring data, writing SQL queries, building charts, and sharing dashboards.",
+  "requestFramePermissions": []
+}
